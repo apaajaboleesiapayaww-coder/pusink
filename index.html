@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourist Attractions in Indonesia</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">Indonesia Tourism</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#map">Maps</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<header>
+    <h1>Tourist Attractions in Indonesia</h1>
+    <p>Explore Indonesia's Most Beautiful Destinations</p>
+</header>
+
+<!-- Slideshow -->
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTYzMjJ8&ixlib=rb-4.1.0&q=85" alt="Indonesia Tourism">
+</div>
+
+</div>
+
+<!-- Search -->
+<div class="search-box">
+    <input type="text" id="searchInput"
+        placeholder="Search tourist attractions...">
+</div>
+
+  <div class="filter">
+    <button onclick="filterCards('all')">All</button>
+    <button onclick="filterCards('beach')">Beach</button>
+    <button onclick="filterCards('nature')">Nature</button>
+    <button onclick="filterCards('culture')">Culture</button>
+</div>
+<!-- Tourist Cards -->
+<section id="destinations" class="container">
+
+  <div class="card" data-category="beach" onclick="selectPlace(this, 'Raja Ampat Indonesia')">
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1703769605314-18648cfc3428?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTUxOTJ8&ixlib=rb-4.1.0&q=85" alt="Raja Ampat">
+
+    <div class="content">
+        <h2>Raja Ampat</h2>
+        <p><b>Location:</b> Raja Ampat Regency, Southwest Papua, Indonesia.</p>
+        <p>
+    Raja Ampat is one of the world's most beautiful marine tourism destinations, located in Southwest Papua. It is famous for its crystal-clear waters, stunning island landscapes, colorful coral reefs, and extraordinary marine biodiversity. Raja Ampat is a paradise for snorkeling, diving, and nature enthusiasts from around the world.
+</p>
+
+        <button onclick="goToMap('Raja Ampat Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+    
+  <div class="card" data-category="nature" onclick="selectPlace(this, 'Mount Bromo Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1649728424554-55f112320480?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTUwMDR8&ixlib=rb-4.1.0&q=85" alt="Mount Bromo">
+
+    <div class="content">
+        <h2>Mount Bromo</h2>
+        <p><b>Location:</b> Bromo Tengger Semeru National Park, Probolinggo, East Java, Indonesia.</p>
+      <p>
+    Mount Bromo is one of Indonesia's most famous volcanoes and a popular tourist destination. Visitors can enjoy breathtaking sunrise views, the vast Sea of Sand, the beautiful Teletubbies Hills, and the unique culture of the Tengger people.
+</p>
+
+        <button onclick="goToMap('Mount Bromo Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+    <div class="card" data-category="beach" onclick="selectPlace(this, 'Labuan Bajo Indonesia')">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1736477100722-fe2f1ab649ac?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTU5MDV8&ixlib=rb-4.1.0&q=85" alt="Labuan Bajo">
+ 
+    <div class="content">
+        <h2>Labuan Bajo</h2>
+
+        <p><b>Location:</b> Labuan Bajo, West Manggarai Regency, East Nusa Tenggara, Indonesia.</p>
+      <p>
+    Labuan Bajo is a rapidly growing tourist destination located in East Nusa Tenggara, Indonesia. It serves as the main gateway to Komodo National Park, home to the world-famous Komodo dragon. The area is known for its crystal-clear waters, beautiful islands, pink beaches, and spectacular sunsets. Visitors can enjoy island hopping, snorkeling, diving, and exploring some of Indonesia's most breathtaking marine environments.
+</p>
+
+        <button onclick="goToMap('Labuan Bajo Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+
+      <div class="card" data-category="nature" onclick="selectPlace(this, 'Lake Toba Indonesia')">
+    <div class="card">
+   <img src="https://images.unsplash.com/photo-1701697627581-bb7b0d127895?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTYxNjR8&ixlib=rb-4.1.0&q=85" alt="Lake Toba">
+      
+    <div class="content">
+        <h2>Lake Toba</h2>
+
+        <p><b>Location:</b> Samosir Regency & Toba Regency, North Sumatra, Indonesia.</p>
+<p>
+    Lake Toba is the largest volcanic lake in Southeast Asia and one of Indonesia's most spectacular natural attractions. Formed by a massive volcanic eruption thousands of years ago, the lake offers breathtaking scenery, cool mountain air, and rich Batak cultural heritage, making it a popular destination for both local and international tourists.
+</p>
+
+        <button onclick="goToMap('Lake Toba Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+    <div class="card" data-category="culture" onclick="selectPlace(this, 'Borobudur Temple Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1780748800204-1c2d9be3976d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTUzMzd8&ixlib=rb-4.1.0&q=85" alt="Borobudur Temple">
+
+    <div class="content">
+        <h2>Borobudur Temple</h2>
+
+        <p><b>Location:</b> Borobudur District, Magelang Regency, Central Java, Indonesia.</p>
+<p>
+    Borobudur Temple is the largest Buddhist temple in the world and one of Indonesia's most important cultural heritage sites. Built in the 9th century, this UNESCO World Heritage Site features magnificent architecture, detailed stone carvings, and stunning sunrise views that attract millions of visitors each year.
+</p>
+
+        <button onclick="goToMap('Borobudur Temple Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+  <div class="card" data-category="beach" onclick="selectPlace(this, 'Bali Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1585102260453-b0c7ae8d77de?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTcyODJ8&ixlib=rb-4.1.0&q=85" alt="Bali">
+
+    <div class="content">
+        <h2>Bali</h2>
+        <p><b>Location:</b> Bali Province, Indonesia.</p>
+      <p>
+    Bali is Indonesia's most internationally recognized tourist destination and is often referred to as the Island of the Gods. The island offers a unique combination of beautiful beaches, lush rice terraces, ancient temples, vibrant arts, and rich cultural traditions. Popular attractions include Ubud, Tanah Lot, Uluwatu Temple, and Nusa Penida. Bali attracts millions of visitors every year and remains one of the world's top travel destinations.
+</p>
+
+        <button onclick="goToMap('Bali Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+
+    <div class="card" data-category="nature" onclick="selectPlace(this, 'Kawah Ijen Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1620339479670-4f01adde1eae?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTc2ODJ8&ixlib=rb-4.1.0&q=85" alt="Kawah Ijen">
+
+    <div class="content">
+        <h2>Kawah Ijen</h2>
+
+        <p><b>Location:</b> Banyuwangi Regency, East Java, Indonesia.</p>
+      <p>
+    Kawah Ijen is a world-famous volcanic destination located in East Java, Indonesia. Known for its breathtaking turquoise crater lake and rare blue fire phenomenon, the site attracts travelers, photographers, and adventure seekers from around the globe. The journey to the crater offers stunning views of mountains, forests, and volcanic landscapes. In addition to its natural beauty, visitors can also witness the traditional sulfur mining activities that have become an important part of the area's history and culture.
+</p>
+
+        <button onclick="goToMap('Kawah Ijen Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+      <div class="card" data-category="culture" onclick="selectPlace(this, 'Lawang Sewu Semarang Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1651890053473-b25f7e1672dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTgyNjB8&ixlib=rb-4.1.0&q=85" alt="Lawang Sewu">
+
+    <div class="content">
+        <h2>Lawang Sewu</h2>
+
+        <p><b>Location:</b> Jl. Pemuda No.160, Sekayu, Semarang Tengah, Semarang City, Central Java, Indonesia.</p>
+        <p>
+            Lawang Sewu is one of Indonesia's most iconic historical landmarks. Built during the Dutch colonial era, it is famous for its unique architecture, numerous doors and windows, and rich historical significance.
+        </p>
+
+        <button onclick="goToMap('Lawang Sewu Semarang Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+      <div class="card" data-category="nature" onclick="selectPlace(this, 'Mount Papandayan Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1621262036606-40f341c492f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTg0ODl8&ixlib=rb-4.1.0&q=85" alt="Mount Papandayan">
+
+    <div class="content">
+        <h2>Mount Papandayan</h2>
+        <p><b>Location:</b> Garut Regency, West Java, Indonesia.</p>
+        <p>
+            Mount Papandayan is a popular volcanic mountain known for its beautiful hiking trails, crater landscapes, Edelweiss fields, and breathtaking sunrise views.
+        </p>
+
+        <button onclick="goToMap('Mount Papandayan Garut Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+        <div class="card" data-category="nature" onclick="selectPlace(this, 'Tangkuban Perahu Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1625670337581-926aff02c21f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTg2NDF8&ixlib=rb-4.1.0&q=85" alt="Tangkuban Perahu">
+
+    <div class="content">
+        <h2>Tangkuban Perahu</h2>
+        <p><b>Location:</b> Lembang, West Bandung Regency, West Java, Indonesia.</p>
+        <p>
+            Tangkuban Perahu is one of Indonesia's most famous volcanic attractions, known for its distinctive crater, cool mountain air, and stunning natural scenery.
+        </p>
+
+        <button onclick="goToMap('Tangkuban Perahu Lembang Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+      <div class="card" data-category="nature" onclick="selectPlace(this, 'Kawah Ratu Bogor Indonesia')">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1703779752827-182a3e7a08cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wzMjM4NDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODE3OTg4MDN8&ixlib=rb-4.1.0&q=85" alt="Kawah Ratu">
+
+    <div class="content">
+        <h2>Kawah Ratu</h2>
+        <p><b>Location:</b> Mount Salak Endah, Bogor Regency, West Java, Indonesia.</p>
+        <p>
+            Kawah Ratu is a volcanic crater located on Mount Salak. It is known for its unique geothermal landscape, sulfur vents, natural hot springs, and scenic hiking trails surrounded by lush tropical forests.
+        </p>
+
+        <button onclick="goToMap('Kawah Ratu Bogor Indonesia')">
+            View on Map
+        </button>
+    </div>
+</div>
+  
+</section>
+
+<!-- Google Maps -->
+<section id="map">
+    <h2>Tourist Location Map</h2>
+
+   <iframe
+id="touristMap"
+width="100%"
+height="450"
+style="border:0;"
+allowfullscreen=""
+loading="lazy"
+src="https://maps.google.com/maps?q=Raja%20Ampat%20Indonesia&t=&z=10&ie=UTF8&iwloc=&output=embed">
+</iframe>
+  
+<!-- Back To Top -->
+<button id="backToTop">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
